@@ -1,0 +1,15 @@
+{
+  "display_name": "神谕面板修复",
+  "name": "st-panel-repair",
+  "type": "extension",
+  "version": "1.0.1",
+  "author": "Konata",
+  "description": "编辑聊天消息后，把退化成代码块的神谕面板 / 折叠栏重新挂成 iframe",
+  "js": "index.js",
+  "css": "style.css",
+  "loading_order": 300,
+  "requires": [],
+  "optional": [],
+  "auto_update": true,
+  "homePage": "https://github.com/tanght233/st-panel-repair"
+}
